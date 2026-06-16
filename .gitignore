@@ -1,0 +1,30 @@
+node_modules/
+package-lock.json
+
+# Configuración interna de Claude Code
+.claude/
+
+# Archivos de scraping
+scrape-instagram.js
+instagram-data.json
+
+# Otros proyectos en esta carpeta
+academia-adagio.html
+sonrisaperfecta.html
+INSTRUCCIONES.md
+CLAUDE.md
+
+# Imágenes temporales del scraping no usadas en la web
+assets/extra_*.jpg
+assets/post_p*.jpg
+assets/click_*.jpg
+assets/scan_0.jpg
+assets/scan_3.jpg
+assets/scan_4.jpg
+assets/scan_7.jpg
+assets/scan_9.jpg
+assets/scan_10.jpg
+assets/post-*.jpg
+assets/profile.jpg
+assets/instagram/
+assets/instagram-screenshot.png
